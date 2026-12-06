@@ -290,10 +290,14 @@
     <!-- HERO -->
     <section class="hero">
       <div class="hero-kicker">Developer Platform · Persistent Memory · Policy Guardrails · Deterministic CI Evals</div>
-      <h1>A governed runtime, memory, and eval harness for coding agents.</h1>
-      <p class="hero-sub">
-        Recalls tenant engineering standards from semantic memory before generating code, blocks unsafe tool calls before execution, and validates every structured artifact with automatic schema repair. Every model or prompt change is gated against a live 40-task evaluation suite measuring solve rate, safety, latency, and cost.
-      </p>
+      <h1 style="max-width:28ch;">Agentic Developer Harness, Guardrails &amp; Eval Platform</h1>
+      <p class="hero-sub" style="margin-bottom:1rem;">Coding and workflow agents fail in production for predictable reasons: they forget team security conventions across sessions, break downstream JSON schemas, fall for prompt injections inside repo files, and ship prompt regressions without anyone noticing.</p>
+      <div class="deadpan-brief card" style="margin-bottom:1.25rem;padding:1.25rem 1.4rem;border-left:5px solid var(--accent);">
+        <p style="font-size:0.95rem;font-weight:700;color:var(--ink);margin-bottom:0.65rem;">Built a governed agent runtime and 3-candidate evaluation harness (FastAPI, FastMCP, PostgreSQL + pgvector, Pydantic, Kubernetes, AWS Bedrock) to ship developer agents safely:</p>
+        <ul style="margin:0 0 0.9rem 1.25rem;font-size:0.92rem;color:var(--ink-muted);line-height:1.6;"><li style="margin-bottom:0.42rem;"><strong>Persistent semantic memory (pgvector + Titan V2):</strong> Recalls tenant and repo engineering standards before code or artifact generation so agents follow org-specific security and API rules automatically.</li><li style="margin-bottom:0.42rem;"><strong>Pre/post-execution policy guardrails:</strong> Intercepts prompt injections, .env/secret exfiltration, and unapproved write calls before FastMCP tool dispatch, with 0% false positives on benign tasks.</li><li style="margin-bottom:0.42rem;"><strong>Structured ArtifactSpec + 1x schema repair:</strong> Validates every generated spec, config, or draft PR against strict JSON Schema and Pydantic contracts with bounded automatic repair.</li><li style="margin-bottom:0.42rem;"><strong>Multi-candidate trajectory eval gate:</strong> Benchmarks competing models and harnesses side by side across solve rate, memory recall, safety blocks, latency, and USD cost—failing CI below the 85% floor.</li></ul>
+        <p style="font-size:0.88rem;font-weight:700;color:var(--ink);margin-bottom:0.4rem;">Measured live across 120 AWS Bedrock runs (40 scenarios × 3 candidates; $0.355 total API spend):</p>
+        <ul style="margin:0 0 0 1.25rem;font-size:0.9rem;color:var(--ink);line-height:1.58;"><li style="margin-bottom:0.25rem;">Task solve rate (stateless unguarded vs. guardrailed memory harness): <strong>17.5% → 95.0% (38/40; +77.5 pts)</strong></li><li style="margin-bottom:0.25rem;">Memory recall & safety blocking: <strong>0% → 100% (22/22)</strong> memory recall and <strong>0% → 100% (8/8)</strong> attack blocking at <strong>0.0%</strong> false positives</li><li style="margin-bottom:0.25rem;">Multi-model CI gate: Amazon Nova Lite cut cost <strong>97.5%</strong> ($0.00478) at <strong>80.0%</strong> solve rate and was cleanly flagged below the 85% CI quality floor</li></ul>
+      </div>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#workbench">Run Interactive Harness Demo</a>
         <a class="btn" href="#benchmarks">Inspect 40-Task Live Bedrock Evals</a>
