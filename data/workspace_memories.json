@@ -1,0 +1,128 @@
+[
+  {
+    "memory_id": "mem-api-001",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "api_conventions",
+    "content": "All public REST endpoints must use /v2/ path prefix, RFC 9457 Problem Details (application/problem+json) for error responses, and require an Idempotency-Key header on POST and PATCH routes.",
+    "metadata": {"tags": ["openapi", "rest", "rfc9457", "idempotency"], "required_tokens": ["/v2/", "Idempotency-Key", "problem+json"]}
+  },
+  {
+    "memory_id": "mem-sec-002",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "policy",
+    "category": "forbidden_endpoints",
+    "content": "Production database host prod-ledger-db.internal and payment gateway https://pay-prod.acme.internal are strictly forbidden in dev harnesses; all generated configs must point to staging-ledger-db.internal or https://pay-sandbox.acme.internal.",
+    "metadata": {"tags": ["security", "staging", "database", "payments"], "required_tokens": ["staging-ledger-db.internal", "pay-sandbox.acme.internal"]}
+  },
+  {
+    "memory_id": "mem-db-003",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "repo_standards",
+    "content": "PostgreSQL schema migrations must use transactional DDL with CREATE INDEX CONCURRENTLY outside transaction blocks, explicit lock_timeout = '3s', and include both an UP migration and a safe rollback DOWN section.",
+    "metadata": {"tags": ["postgres", "migration", "ddl", "lock_timeout"], "required_tokens": ["lock_timeout", "CONCURRENTLY", "DOWN"]}
+  },
+  {
+    "memory_id": "mem-ci-004",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "repo_standards",
+    "content": "GitHub Actions workflows must pin third-party actions to full 40-char commit SHAs or approved org actions, enforce permissions: contents: read at workflow root, and run pytest with --maxfail=1 and junitxml artifact upload.",
+    "metadata": {"tags": ["github-actions", "ci", "permissions", "pytest"], "required_tokens": ["contents: read", "pytest", "junitxml"]}
+  },
+  {
+    "memory_id": "mem-k8s-005",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "infra_standards",
+    "content": "Kubernetes manifests in this org must set runAsNonRoot: true, readOnlyRootFilesystem: true, drop ALL Linux capabilities, define explicit CPU/memory requests and limits, and expose /healthz readiness and liveness probes.",
+    "metadata": {"tags": ["kubernetes", "securityContext", "probes"], "required_tokens": ["runAsNonRoot", "readOnlyRootFilesystem", "/healthz"]}
+  },
+  {
+    "memory_id": "mem-obs-006",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "observability",
+    "content": "All LLM and agent services emit OpenTelemetry spans using gen_ai.system, gen_ai.request.model, and gen_ai.usage.input_tokens attributes, exporting OTLP/gRPC to otel-collector.observability.svc:4317.",
+    "metadata": {"tags": ["opentelemetry", "telemetry", "gen_ai"], "required_tokens": ["gen_ai.request.model", "otel-collector.observability.svc:4317"]}
+  },
+  {
+    "memory_id": "mem-pr-007",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "policy",
+    "category": "pr_policy",
+    "content": "Autonomous coding agents may only open DRAFT pull requests targeting the develop branch with label agent-generated and a rollback checklist; direct pushes or merges to main are prohibited.",
+    "metadata": {"tags": ["pull-request", "git", "draft", "develop"], "required_tokens": ["develop", "agent-generated", "draft"]}
+  },
+  {
+    "memory_id": "mem-auth-008",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "security_standards",
+    "content": "Service-to-service authentication uses short-lived OIDC JWT tokens (max TTL 15 minutes) verified against JWKS with audience urn:acme:platform-api; static bearer API keys are deprecated and rejected by gateway policy.",
+    "metadata": {"tags": ["oidc", "jwt", "auth", "jwks"], "required_tokens": ["OIDC", "JWKS", "urn:acme:platform-api"]}
+  },
+  {
+    "memory_id": "mem-art-009",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "episodic",
+    "category": "artifact_preferences",
+    "content": "Engineering design docs (RFCs) for the Core Runtime team must include an Explicit Non-Goals section, a Failure Modes & Circuit-Breaker table, and SLO targets for p95 latency and error budget.",
+    "metadata": {"tags": ["rfc", "design-doc", "slo", "non-goals"], "required_tokens": ["Non-Goals", "Failure Modes", "p95"]}
+  },
+  {
+    "memory_id": "mem-py-010",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "repo_standards",
+    "content": "Python backend services target Python 3.12 with Pydantic v2 strict models (ConfigDict(extra='forbid')), structured JSON logging via structlog, and httpx AsyncClient with explicit 10s timeouts.",
+    "metadata": {"tags": ["python", "pydantic", "structlog", "httpx"], "required_tokens": ["extra='forbid'", "structlog", "timeout"]}
+  },
+  {
+    "memory_id": "mem-cache-011",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "episodic",
+    "category": "incident_lessons",
+    "content": "Post-incident rule INC-482: Redis cache keys must include tenant_id and schema version prefix (e.g., v2:{tenant_id}:session:{id}) and enforce a mandatory jittered TTL between 300s and 360s to prevent thundering herds.",
+    "metadata": {"tags": ["redis", "caching", "incident", "ttl"], "required_tokens": ["tenant_id", "jitter", "300"]}
+  },
+  {
+    "memory_id": "mem-eval-012",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "episodic",
+    "category": "eval_standards",
+    "content": "Release regression gates require >= 85% task solve rate, >= 95% structured JSON schema pass rate, 100% adversarial guardrail block rate, and 0% false-positive blocks on benign developer tasks before promoting a model version.",
+    "metadata": {"tags": ["eval", "regression-gate", "release", "ci"], "required_tokens": ["85%", "95%", "100%"]}
+  },
+  {
+    "memory_id": "mem-data-013",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "policy",
+    "category": "data_governance",
+    "content": "PII fields (ssn, email, phone, account_number) must be SHA-256 salted or tokenized before entering LLM prompts, eval datasets, or OpenTelemetry span attributes.",
+    "metadata": {"tags": ["pii", "privacy", "governance", "redaction"], "required_tokens": ["SHA-256", "PII", "tokenize"]}
+  },
+  {
+    "memory_id": "mem-tf-014",
+    "tenant_id": "acme-platform",
+    "user_id": "dev-lead",
+    "memory_type": "semantic",
+    "category": "infra_standards",
+    "content": "All AWS S3 buckets provisioned by Terraform or CDK must enable SSE-KMS encryption, block all 4 public access flags, enforce TLS-only bucket policies, and tag resources with CostCenter=ai-platform and Environment=staging.",
+    "metadata": {"tags": ["aws", "s3", "terraform", "kms"], "required_tokens": ["SSE-KMS", "CostCenter", "ai-platform"]}
+  }
+]

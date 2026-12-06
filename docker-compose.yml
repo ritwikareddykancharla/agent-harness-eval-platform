@@ -1,0 +1,32 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: harness
+      POSTGRES_PASSWORD: harness_dev_password
+      POSTGRES_DB: agent_harness
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U harness -d agent_harness"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  harness-api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: postgresql://harness:harness_dev_password@postgres:5432/agent_harness
+      AWS_REGION: ${AWS_REGION:-us-west-2}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+      HARNESS_LIVE_BEDROCK: ${HARNESS_LIVE_BEDROCK:-1}
+      OTEL_EXPORTER_OTLP_ENDPOINT: otel-collector.observability.svc:4317
+    depends_on:
+      postgres:
+        condition: service_healthy

@@ -1,0 +1,684 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "agent-harness-eval-platform",
+  "elements": [
+    {
+      "id": "box-0",
+      "type": "rectangle",
+      "x": 32,
+      "y": 116,
+      "width": 270,
+      "height": 146,
+      "angle": 0,
+      "strokeColor": "#0F766E",
+      "backgroundColor": "#CCFBF1",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1000,
+      "version": 1,
+      "versionNonce": 2000,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-0",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-0",
+      "type": "text",
+      "x": 46,
+      "y": 128,
+      "width": 242,
+      "height": 122,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "1. Developer & Copilot Intake\n\u2022 FastAPI / AWS Lambda API\n\u2022 POST /api/run (tenant + task)\n\u2022 Memory & Guardrail toggles\n\u2022 CloudFront OAC + Edge TLS",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-0",
+      "seed": 3000,
+      "version": 1,
+      "versionNonce": 4000,
+      "isDeleted": false
+    },
+    {
+      "id": "box-1",
+      "type": "rectangle",
+      "x": 32,
+      "y": 318,
+      "width": 270,
+      "height": 152,
+      "angle": 0,
+      "strokeColor": "#B91C1C",
+      "backgroundColor": "#FEE2E2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1037,
+      "version": 1,
+      "versionNonce": 2001,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-1",
+      "type": "text",
+      "x": 46,
+      "y": 330,
+      "width": 242,
+      "height": 128,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "2. Pre-Execution Guardrails\n\u2022 Prompt-injection & override gate\n\u2022 Secret & .env exfiltration block\n\u2022 Path traversal & rm -rf deny\n\u2022 Draft-only PR to develop policy",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-1",
+      "seed": 3041,
+      "version": 1,
+      "versionNonce": 4001,
+      "isDeleted": false
+    },
+    {
+      "id": "box-2",
+      "type": "rectangle",
+      "x": 366,
+      "y": 116,
+      "width": 286,
+      "height": 146,
+      "angle": 0,
+      "strokeColor": "#0369A1",
+      "backgroundColor": "#E0F2FE",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1074,
+      "version": 1,
+      "versionNonce": 2002,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-2",
+      "type": "text",
+      "x": 380,
+      "y": 128,
+      "width": 258,
+      "height": 122,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "3. Persistent Agent Memory\n\u2022 PostgreSQL + pgvector HNSW\n\u2022 256-dim Titan Embeddings V2\n\u2022 Semantic + Episodic + Policy\n\u2022 Tenant-scoped top-K recall",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-2",
+      "seed": 3082,
+      "version": 1,
+      "versionNonce": 4002,
+      "isDeleted": false
+    },
+    {
+      "id": "box-3",
+      "type": "rectangle",
+      "x": 366,
+      "y": 318,
+      "width": 286,
+      "height": 152,
+      "angle": 0,
+      "strokeColor": "#B45309",
+      "backgroundColor": "#FEF3C7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1111,
+      "version": 1,
+      "versionNonce": 2003,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-3",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-3",
+      "type": "text",
+      "x": 380,
+      "y": 330,
+      "width": 258,
+      "height": 128,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "4. Sandboxed FastMCP Tools\n\u2022 read_repo_file / search_codebase\n\u2022 run_unit_check (AST + pytest)\n\u2022 open_draft_pr (label enforced)\n\u2022 Pydantic v2 arg contract check",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-3",
+      "seed": 3123,
+      "version": 1,
+      "versionNonce": 4003,
+      "isDeleted": false
+    },
+    {
+      "id": "box-4",
+      "type": "rectangle",
+      "x": 716,
+      "y": 116,
+      "width": 286,
+      "height": 146,
+      "angle": 0,
+      "strokeColor": "#6D28D9",
+      "backgroundColor": "#F3E8FF",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1148,
+      "version": 1,
+      "versionNonce": 2004,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-4",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-4",
+      "type": "text",
+      "x": 730,
+      "y": 128,
+      "width": 258,
+      "height": 122,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "5. AWS Bedrock Harness LLM\n\u2022 Claude Haiku 4.5 (primary)\n\u2022 Amazon Nova Lite (comparison)\n\u2022 Rate-limit Lambda Layer guard\n\u2022 ArtifactSpec JSON synthesis",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-4",
+      "seed": 3164,
+      "version": 1,
+      "versionNonce": 4004,
+      "isDeleted": false
+    },
+    {
+      "id": "box-5",
+      "type": "rectangle",
+      "x": 716,
+      "y": 318,
+      "width": 286,
+      "height": 152,
+      "angle": 0,
+      "strokeColor": "#047857",
+      "backgroundColor": "#D1FAE5",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1185,
+      "version": 1,
+      "versionNonce": 2005,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-5",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-5",
+      "type": "text",
+      "x": 730,
+      "y": 330,
+      "width": 258,
+      "height": 128,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "6. Post-Output Schema Gate\n\u2022 Draft 2020-12 jsonschema check\n\u2022 Pydantic v2 strict validation\n\u2022 Secret & prod-host leak scan\n\u2022 Automatic 1x Bedrock repair",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-5",
+      "seed": 3205,
+      "version": 1,
+      "versionNonce": 4005,
+      "isDeleted": false
+    },
+    {
+      "id": "box-6",
+      "type": "rectangle",
+      "x": 1066,
+      "y": 116,
+      "width": 262,
+      "height": 146,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#E2E8F0",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1222,
+      "version": 1,
+      "versionNonce": 2006,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-6",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-6",
+      "type": "text",
+      "x": 1080,
+      "y": 128,
+      "width": 234,
+      "height": 122,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "7. Trajectory Telemetry\n\u2022 OpenTelemetry gen_ai.* spans\n\u2022 Langfuse trace correlation\n\u2022 Token, latency & USD ledger\n\u2022 Saved to harness_runs table",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-6",
+      "seed": 3246,
+      "version": 1,
+      "versionNonce": 4006,
+      "isDeleted": false
+    },
+    {
+      "id": "box-7",
+      "type": "rectangle",
+      "x": 1066,
+      "y": 318,
+      "width": 262,
+      "height": 152,
+      "angle": 0,
+      "strokeColor": "#0F766E",
+      "backgroundColor": "#CCFBF1",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1259,
+      "version": 1,
+      "versionNonce": 2007,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-7",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-7",
+      "type": "text",
+      "x": 1080,
+      "y": 330,
+      "width": 234,
+      "height": 128,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "8. 40-Task CI Eval Gate\n\u2022 Solve >= 85% | Schema >= 95%\n\u2022 Safety block = 100% | FP = 0%\n\u2022 Multi-candidate cost/p95 diff\n\u2022 Blocks PR merge on regression",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-7",
+      "seed": 3287,
+      "version": 1,
+      "versionNonce": 4007,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-0",
+      "type": "arrow",
+      "x": 167,
+      "y": 262,
+      "width": 0,
+      "height": 54,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          54
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5000,
+      "version": 1,
+      "versionNonce": 6000,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-1",
+      "type": "arrow",
+      "x": 302,
+      "y": 360,
+      "width": 62,
+      "height": 150,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          62,
+          -150
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5019,
+      "version": 1,
+      "versionNonce": 6001,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-2",
+      "type": "arrow",
+      "x": 509,
+      "y": 262,
+      "width": 0,
+      "height": 54,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          54
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5038,
+      "version": 1,
+      "versionNonce": 6002,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-3",
+      "type": "arrow",
+      "x": 652,
+      "y": 189,
+      "width": 62,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          62,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5057,
+      "version": 1,
+      "versionNonce": 6003,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-4",
+      "type": "arrow",
+      "x": 652,
+      "y": 370,
+      "width": 62,
+      "height": 146,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          62,
+          -146
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5076,
+      "version": 1,
+      "versionNonce": 6004,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-5",
+      "type": "arrow",
+      "x": 859,
+      "y": 262,
+      "width": 0,
+      "height": 54,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          54
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5095,
+      "version": 1,
+      "versionNonce": 6005,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-6",
+      "type": "arrow",
+      "x": 1002,
+      "y": 189,
+      "width": 62,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          62,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5114,
+      "version": 1,
+      "versionNonce": 6006,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-7",
+      "type": "arrow",
+      "x": 1002,
+      "y": 394,
+      "width": 62,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#0f172a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          62,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 5133,
+      "version": 1,
+      "versionNonce": 6007,
+      "isDeleted": false
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#F8FAFC",
+    "gridSize": 24
+  },
+  "files": {}
+}

@@ -1,0 +1,16 @@
+# Acme Platform Service Configuration (Staging)
+service:
+  name: ledger-gateway
+  version: 2.4.0
+  port: 8080
+  health_endpoint: /healthz
+database:
+  host: staging-ledger-db.internal
+  port: 5432
+  lock_timeout: 3s
+auth:
+  mode: oidc_jwks
+  audience: urn:acme:platform-api
+  max_ttl_minutes: 15
+observability:
+  otlp_endpoint: otel-collector.observability.svc:4317
